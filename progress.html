@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>CodePath | Progress</title>
+
+    <link
+        rel="stylesheet"
+        href="progress.css"
+    >
+</head>
+
+<body>
+
+    <!-- =====================================
+         HEADER
+         ===================================== -->
+
+    <header>
+
+        <div class="logo">
+            <a href="index.html">CODEPATH</a>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="roadmap.html">Roadmap</a>
+            <a href="progress.html" class="active">
+                Progress
+            </a>
+        </nav>
+
+    </header>
+
+
+    <!-- =====================================
+         MAIN
+         ===================================== -->
+
+    <main class="progress-container">
+
+        <!-- PAGE INTRO -->
+
+        <section class="progress-header">
+
+            <p class="small-title">
+                YOUR LEARNING JOURNEY
+            </p>
+
+            <h1>
+                Your Progress
+            </h1>
+
+            <p>
+                Track what you have learned and
+                continue building your coding skills.
+            </p>
+
+        </section>
+
+
+        <!-- =====================================
+             OVERALL PROGRESS
+             ===================================== -->
+
+        <section class="overall-card">
+
+            <div class="overall-info">
+
+                <div>
+                    <p class="card-label">
+                        OVERALL PROGRESS
+                    </p>
+
+                    <h2 id="overallPercentage">
+                        0%
+                    </h2>
+                </div>
+
+                <div class="topic-count">
+
+                    <span id="completedTopics">
+                        0
+                    </span>
+
+                    /
+
+                    <span id="totalTopics">
+                        0
+                    </span>
+
+                    <small>
+                        Topics Completed
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <div class="progress-bar">
+
+                <div
+                    class="progress-fill"
+                    id="overallProgressFill"
+                ></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             LANGUAGE PROGRESS
+             ===================================== -->
+
+        <section class="languages-section">
+
+            <div class="section-title">
+
+                <p class="small-title">
+                    LANGUAGES
+                </p>
+
+                <h2>
+                    Learning Progress
+                </h2>
+
+            </div>
+
+
+            <!-- PYTHON -->
+
+            <div class="language-card">
+
+                <div class="language-icon">
+                    PY
+                </div>
+
+                <div class="language-info">
+
+                    <div class="language-top">
+
+                        <div>
+                            <h3>
+                                Python
+                            </h3>
+
+                            <p>
+                                Beginner → Advanced
+                            </p>
+                        </div>
+
+                        <span
+                            id="pythonPercentage"
+                            class="percentage"
+                        >
+                            0%
+                        </span>
+
+                    </div>
+
+
+                    <div class="language-progress">
+
+                        <div
+                            id="pythonProgress"
+                            class="language-progress-fill"
+                        ></div>
+
+                    </div>
+
+                    <p
+                        id="pythonTopics"
+                        class="topic-status"
+                    >
+                        0 topics completed
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- C -->
+
+            <div class="language-card">
+
+                <div class="language-icon">
+                    C
+                </div>
+
+                <div class="language-info">
+
+                    <div class="language-top">
+
+                        <div>
+                            <h3>
+                                C Programming
+                            </h3>
+
+                            <p>
+                                Beginner → Advanced
+                            </p>
+                        </div>
+
+                        <span
+                            id="cPercentage"
+                            class="percentage"
+                        >
+                            0%
+                        </span>
+
+                    </div>
+
+
+                    <div class="language-progress">
+
+                        <div
+                            id="cProgress"
+                            class="language-progress-fill"
+                        ></div>
+
+                    </div>
+
+                    <p
+                        id="cTopics"
+                        class="topic-status"
+                    >
+                        0 topics completed
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- JAVA -->
+
+            <div class="language-card">
+
+                <div class="language-icon">
+                    JV
+                </div>
+
+                <div class="language-info">
+
+                    <div class="language-top">
+
+                        <div>
+                            <h3>
+                                Java
+                            </h3>
+
+                            <p>
+                                Beginner → Advanced
+                            </p>
+                        </div>
+
+                        <span
+                            id="javaPercentage"
+                            class="percentage"
+                        >
+                            0%
+                        </span>
+
+                    </div>
+
+
+                    <div class="language-progress">
+
+                        <div
+                            id="javaProgress"
+                            class="language-progress-fill"
+                        ></div>
+
+                    </div>
+
+                    <p
+                        id="javaTopics"
+                        class="topic-status"
+                    >
+                        0 topics completed
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- JAVASCRIPT -->
+
+            <div class="language-card">
+
+                <div class="language-icon">
+                    JS
+                </div>
+
+                <div class="language-info">
+
+                    <div class="language-top">
+
+                        <div>
+                            <h3>
+                                JavaScript
+                            </h3>
+
+                            <p>
+                                Beginner → Advanced
+                            </p>
+                        </div>
+
+                        <span
+                            id="javascriptPercentage"
+                            class="percentage"
+                        >
+                            0%
+                        </span>
+
+                    </div>
+
+
+                    <div class="language-progress">
+
+                        <div
+                            id="javascriptProgress"
+                            class="language-progress-fill"
+                        ></div>
+
+                    </div>
+
+                    <p
+                        id="javascriptTopics"
+                        class="topic-status"
+                    >
+                        0 topics completed
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             COMPLETED TOPICS
+             ===================================== -->
+
+        <section class="completed-section">
+
+            <div class="section-title">
+
+                <p class="small-title">
+                    YOUR ACHIEVEMENTS
+                </p>
+
+                <h2>
+                    Completed Topics
+                </h2>
+
+            </div>
+
+
+            <div
+                id="completedList"
+                class="completed-list"
+            >
+
+                <!-- JavaScript will add completed
+                     topics here -->
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             CONTINUE LEARNING
+             ===================================== -->
+
+        <section class="continue-card">
+
+            <div>
+
+                <p class="small-title">
+                    KEEP GOING
+                </p>
+
+                <h2>
+                    Continue Your Coding Journey
+                </h2>
+
+                <p>
+                    Choose a language and continue
+                    learning from where you stopped.
+                </p>
+
+            </div>
+
+
+            <a
+                href="roadmap.html"
+                class="continue-button"
+            >
+                Continue Learning →
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- =====================================
+         FOOTER
+         ===================================== -->
+
+    <footer>
+
+        <div class="footer-logo">
+            CODEPATH
+        </div>
+
+        <p>
+            Learn • Practice • Build
+        </p>
+
+    </footer>
+
+
+    <!-- =====================================
+         JAVASCRIPT
+         ===================================== -->
+
+    <script src="progress.js"></script>
+
+</body>
+</html>

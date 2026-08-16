@@ -1,0 +1,515 @@
+/* =========================================================
+   CODEPATH — TOPIC PAGE
+   DIGITAL BLACK THEME
+   ========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #050505;
+    color: #f5f5f5;
+    line-height: 1.7;
+}
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+header {
+    width: 100%;
+    padding: 20px 7%;
+    background: #080808;
+    border-bottom: 1px solid #222;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.logo a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+nav a {
+    color: #aaa;
+    text-decoration: none;
+    margin-left: 25px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #fff;
+}
+
+/* =========================================================
+   MAIN CONTAINER
+   ========================================================= */
+
+.topic-container {
+    width: min(1100px, 90%);
+    margin: 50px auto;
+}
+
+/* =========================================================
+   BREADCRUMB
+   ========================================================= */
+
+.breadcrumb {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.breadcrumb span {
+    color: #fff;
+}
+
+/* =========================================================
+   TOPIC HEADER
+   ========================================================= */
+
+.topic-header {
+    padding: 40px;
+    background: #0c0c0c;
+    border: 1px solid #222;
+    border-radius: 14px;
+    margin-bottom: 30px;
+}
+
+.topic-header h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.topic-header p {
+    color: #aaa;
+    max-width: 750px;
+}
+
+.topic-meta {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.topic-meta span {
+    padding: 6px 14px;
+    background: #151515;
+    border: 1px solid #292929;
+    border-radius: 20px;
+    font-size: 13px;
+    color: #bbb;
+}
+
+/* =========================================================
+   PROGRESS
+   ========================================================= */
+
+.progress-container {
+    margin-top: 25px;
+}
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    color: #aaa;
+    font-size: 14px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 7px;
+    background: #202020;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    width: 0%;
+    height: 100%;
+    background: #ffffff;
+    transition: width 0.4s ease;
+}
+
+/* =========================================================
+   LESSON SECTIONS
+   ========================================================= */
+
+.lesson-section {
+    background: #0b0b0b;
+    border: 1px solid #202020;
+    border-radius: 14px;
+    padding: 35px;
+    margin-bottom: 25px;
+}
+
+.lesson-section h2 {
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.lesson-section h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.lesson-section p {
+    color: #bdbdbd;
+    margin-bottom: 15px;
+}
+
+.lesson-section strong {
+    color: #ffffff;
+}
+
+/* =========================================================
+   LESSON CONTENT
+   ========================================================= */
+
+.lesson-content-area {
+    color: #c5c5c5;
+}
+
+.lesson-content-area p {
+    margin-bottom: 18px;
+}
+
+/* =========================================================
+   CODE BLOCK
+   ========================================================= */
+
+.code-box {
+    background: #030303;
+    border: 1px solid #252525;
+    border-radius: 10px;
+    overflow-x: auto;
+    margin-top: 20px;
+}
+
+.code-box pre {
+    padding: 22px;
+    color: #e6e6e6;
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+code {
+    font-family: Consolas, "Courier New", monospace;
+}
+
+/* =========================================================
+   OUTPUT
+   ========================================================= */
+
+.output-box {
+    margin-top: 20px;
+}
+
+.output-box h4 {
+    margin-bottom: 10px;
+    color: #aaa;
+}
+
+.output-box pre {
+    background: #000;
+    border: 1px solid #222;
+    border-radius: 10px;
+    padding: 20px;
+    color: #ddd;
+    font-family: Consolas, "Courier New", monospace;
+    overflow-x: auto;
+}
+
+/* =========================================================
+   QUESTION
+   ========================================================= */
+
+.question-card {
+    background: #0d0d0d;
+    border: 1px solid #252525;
+    border-radius: 12px;
+    padding: 25px;
+}
+
+.options {
+    display: grid;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.answer-option {
+    width: 100%;
+    text-align: left;
+    padding: 15px 18px;
+    border-radius: 9px;
+    border: 1px solid #292929;
+    background: #111;
+    color: #ddd;
+    cursor: pointer;
+    transition: 0.25s;
+    font-size: 15px;
+}
+
+.answer-option:hover {
+    background: #191919;
+    border-color: #555;
+}
+
+.answer-option.selected {
+    border-color: #fff;
+    background: #1b1b1b;
+    color: #fff;
+}
+
+/* =========================================================
+   CHECK BUTTON
+   ========================================================= */
+
+#checkAnswer {
+    margin-top: 20px;
+    padding: 12px 22px;
+    background: #fff;
+    color: #000;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 700;
+    transition: 0.25s;
+}
+
+#checkAnswer:hover {
+    background: #ddd;
+}
+
+.answer-feedback {
+    margin-top: 15px;
+    font-weight: 600;
+}
+
+.answer-feedback.success {
+    color: #fff;
+}
+
+.answer-feedback.error {
+    color: #aaa;
+}
+
+/* =========================================================
+   CHALLENGE
+   ========================================================= */
+
+.challenge-content {
+    color: #bbb;
+}
+
+.challenge-hint {
+    margin-top: 20px;
+    padding: 15px;
+    background: #111;
+    border-left: 3px solid #777;
+    color: #bbb;
+}
+
+.challenge-hint span {
+    color: #fff;
+}
+
+/* =========================================================
+   SOLUTION
+   ========================================================= */
+
+#showSolution {
+    margin-top: 20px;
+    padding: 12px 20px;
+    background: #111;
+    color: #fff;
+    border: 1px solid #333;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#showSolution:hover {
+    background: #1a1a1a;
+}
+
+.solution-box {
+    display: none;
+    margin-top: 20px;
+}
+
+.solution-box.show {
+    display: block;
+}
+
+.solution-box pre {
+    background: #030303;
+    border: 1px solid #222;
+    padding: 20px;
+    border-radius: 10px;
+    overflow-x: auto;
+    color: #ddd;
+}
+
+/* =========================================================
+   COMPLETE BUTTON
+   ========================================================= */
+
+#completeTopic {
+    width: 100%;
+    margin-top: 10px;
+    padding: 15px;
+    background: #fff;
+    color: #000;
+    border: none;
+    border-radius: 9px;
+    font-weight: 700;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+#completeTopic:hover {
+    background: #ddd;
+}
+
+#completeTopic.completed {
+    background: #171717;
+    color: #fff;
+    border: 1px solid #444;
+}
+
+/* =========================================================
+   PREVIOUS / NEXT
+   ========================================================= */
+
+.topic-navigation {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.topic-navigation button {
+    padding: 13px 25px;
+    background: #111;
+    color: #fff;
+    border: 1px solid #333;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.topic-navigation button:hover:not(:disabled) {
+    background: #1c1c1c;
+    border-color: #666;
+}
+
+.topic-navigation button:disabled {
+    cursor: not-allowed;
+    opacity: 0.35;
+}
+
+/* =========================================================
+   SIDEBAR PROGRESS
+   ========================================================= */
+
+.sidebar-progress {
+    margin-top: 20px;
+    padding: 20px;
+    background: #0c0c0c;
+    border: 1px solid #222;
+    border-radius: 12px;
+}
+
+.sidebar-progress-header {
+    display: flex;
+    justify-content: space-between;
+    color: #aaa;
+    margin-bottom: 10px;
+}
+
+.sidebar-progress-bar {
+    width: 100%;
+    height: 6px;
+    background: #222;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.sidebar-progress-fill {
+    width: 0%;
+    height: 100%;
+    background: #fff;
+}
+
+/* =========================================================
+   LINKS
+   ========================================================= */
+
+a {
+    color: #fff;
+}
+
+a:hover {
+    color: #ccc;
+}
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 18px 5%;
+    }
+
+    nav a {
+        margin-left: 12px;
+        font-size: 13px;
+    }
+
+    .topic-container {
+        width: 92%;
+        margin: 30px auto;
+    }
+
+    .topic-header {
+        padding: 25px;
+    }
+
+    .topic-header h1 {
+        font-size: 30px;
+    }
+
+    .lesson-section {
+        padding: 22px;
+    }
+
+    .lesson-section h2 {
+        font-size: 22px;
+    }
+
+    .topic-navigation {
+        flex-direction: column;
+    }
+
+    .topic-navigation button {
+        width: 100%;
+    }
+
+}
